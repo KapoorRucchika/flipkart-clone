@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flipkart Clone</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="#">
+        <img src="images/pic1.png" class="logo">
+      </a>
+
+      <form class="d-flex flex-grow-1 mx-4 search-bar">
+        <input class="form-control" type="search" placeholder="Search for Products, Brands and More">
+      </form>
+
+      <div class="btn-group me-3">
+        <button class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown">Login</button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">New Customer?</a></li>
+          <li>
+            <hr class="dropdown-divider">
+          </li>
+          <li><a class="dropdown-item" href="#">My Profile</a></li>
+          <li><a class="dropdown-item" href="#">Orders</a></li>
+          <li><a class="dropdown-item" href="#">Wishlist</a></li>
+        </ul>
+      </div>
+
+      <a href="#" class="nav-link fw-semibold text-dark">🛒 Cart</a>
+      <a href="#" class="nav-link fw-semibold text-dark ms-3">Become a Seller</a>
+    </div>
+  </nav>
+
+  <!-- ================= CATEGORIES ================= -->
+  <div class="container bg-white mt-4 p-3 rounded">
+    <div class="row text-center">
+      <div class="col category"><img src="images/pic4.jpg">
+        <p>Grocery</p>
+      </div>
+      <div class="col category"><img src="images/pic5.jpg">
+        <p>Mobiles</p>
+      </div>
+      <div class="col category"><img src="images/pic6.jpg">
+        <p>Fashion</p>
+      </div>
+      <div class="col category"><img src="images/pic7.jpg">
+        <p>Electronics</p>
+      </div>
+      <div class="col category"><img src="images/pic8.jpg">
+        <p>Home</p>
+      </div>
+      <div class="col category"><img src="images/pic9.jpg">
+        <p>Appliances</p>
+      </div>
+      <div class="col category"><img src="images/pic10.jpg">
+        <p>Flights</p>
+      </div>
+      <div class="col category"><img src="images/pic11.jpg">
+        <p>Beauty</p>
+      </div>
+      <div class="col category"><img src="images/pic12.jpg">
+        <p>Two Wheelers</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CAROUSEL ================= -->
+  <div class="container mt-4">
+    <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded">
+        <div class="carousel-item active"><img src="images/pic13.webp" class="d-block w-100"></div>
+        <div class="carousel-item"><img src="images/pic14.webp" class="d-block w-100"></div>
+        <div class="carousel-item"><img src="images/pic15.webp" class="d-block w-100"></div>
+        <div class="carousel-item"><img src="images/pic16.webp" class="d-block w-100"></div>
+        <div class="carousel-item"><img src="images/pic17.webp" class="d-block w-100"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= BEST OF ELECTRONICS ================= -->
+  <div class="container mt-5 bg-white p-4 rounded">
+    <h5 class="mb-4">Best Of Electronics</h5>
+    <div class="row g-4 align-items-stretch text-center">
+
+      <div class="col-md-2 product-card">
+        <div class="product-img-box"><img src="images/pic19.webp"></div>
+        <div class="product-info">
+          <p class="product-title">True Wireless</p>
+          <p class="price">Grab Now</p>
+        </div>
+      </div>
+
+      <div class="col-md-2 product-card">
+        <div class="product-img-box"><img src="images/pic20.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Monitors</p>
+          <p class="price">From ₹9,999</p>
+        </div>
+      </div>
+
+      <div class="col-md-2 product-card">
+        <div class="product-img-box"><img src="images/pic21.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Smart Watches</p>
+          <p class="price">From ₹1,099</p>
+        </div>
+      </div>
+
+      <div class="col-md-2 product-card">
+        <div class="product-img-box"><img src="images/pic22.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Fastrack Watches</p>
+          <p class="price">From ₹1,399</p>
+        </div>
+      </div>
+
+      <div class="col-md-2 product-card">
+        <div class="product-img-box"><img src="images/pic23.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Printers</p>
+          <p class="price">From ₹10,999</p>
+        </div>
+      </div>
+
+      <div class="col-md-2 product-card">
+        <div class="product-img-box"><img src="images/pic24.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Monitors</p>
+          <p class="price">From ₹6,599</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= BEAUTY, FOODS, TOYS ================= -->
+  <div class="container mt-5 bg-white p-4 rounded">
+    <h5 class="mb-4">Beauty, Foods, Toys & More</h5>
+    <div class="row g-4 align-items-stretch text-center">
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic25.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Coffee Powder</p>
+          <p class="price">Up to 80% Off</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic26.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Action Toys</p>
+          <p class="price">Up to 70% Off</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic27.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Gym Essentials</p>
+          <p class="price">From ₹139</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic28.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Geared Cycle</p>
+          <p class="price">Up to 70% Off</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic29.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Remote Toys</p>
+          <p class="price">Up to 80% Off</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic30.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Soft Toys</p>
+          <p class="price">Up to 70% Off</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic31.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Electric Cycle</p>
+          <p class="price">Up to 40% Off</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= SPORTS & HEALTHCARE ================= -->
+  <div class="container mt-5 bg-white p-4 rounded">
+    <h5 class="mb-4">Sports, Healthcare & More</h5>
+    <div class="row g-4 align-items-stretch text-center">
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic32.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Dry Fruits</p>
+          <p class="price">Up to 75% Off</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic33.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Yoga Mats</p>
+          <p class="price">From ₹159</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic34.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Cycles</p>
+          <p class="price">Up to 40% Off</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic35.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Treadmill</p>
+          <p class="price">Up to 70% Off</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic36.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Food Spreads</p>
+          <p class="price">Up to 75% Off</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic37.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Puzzles</p>
+          <p class="price">From ₹79</p>
+        </div>
+      </div>
+
+      <div class="col product-card">
+        <div class="product-img-box"><img src="images/pic38.webp"></div>
+        <div class="product-info">
+          <p class="product-title">Learning Toys</p>
+          <p class="price">Up to 80% Off</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- ================= FOOTER ================= -->
+  <footer class="flipkart-footer mt-5">
+    <div class="container py-4">
+      <div class="row text-start">
+
+        <div class="col-md-2">
+          <h6>ABOUT</h6>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Flipkart Stories</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Corporate Information</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2">
+          <h6>GROUP COMPANIES</h6>
+          <ul>
+            <li><a href="#">Myntra</a></li>
+            <li><a href="#">Cleartrip</a></li>
+            <li><a href="#">Shopsy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2">
+          <h6>HELP</h6>
+          <ul>
+            <li><a href="#">Payments</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Cancellation & Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2">
+          <h6>CONSUMER POLICY</h6>
+          <ul>
+            <li><a href="#">Cancellation & Returns</a></li>
+            <li><a href="#">Terms Of Use</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Sitemap</a></li>
+            <li><a href="#">Grievance Redressal</a></li>
+            <li><a href="#">EPR Compliance</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2 footer-border">
+          <h6>MAIL US:</h6>
+          <p>
+            Flipkart Internet Private Limited,<br>
+            Buildings Alyssa, Begonia & Clove,<br>
+            Embassy Tech Village,<br>
+            Bengaluru, Karnataka, India
+          </p>
+        </div>
+
+        <div class="col-md-2">
+          <h6>REGISTERED OFFICE ADDRESS:</h6>
+          <p>
+            Flipkart Internet Private Limited,<br>
+            Bengaluru, Karnataka, India<br>
+            <strong>CIN:</strong> U51109KA2012PTC066107<br>
+            <strong>Phone:</strong> 044-45614700
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container d-flex justify-content-between flex-wrap">
+        <div class="footer-links">
+          <span>Become a Seller</span>
+          <span>Advertise</span>
+          <span>Gift Cards</span>
+          <span>Help Center</span>
+        </div>
+        <div>© 2007–2025 Flipkart Clone</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

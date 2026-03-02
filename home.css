@@ -1,0 +1,150 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f1f3f6;
+}
+
+/* Logo */
+.logo {
+  width: 110px;
+}
+
+/* Search */
+.search-bar input {
+  border-radius: 20px;
+  padding-left: 20px;
+}
+
+/* Categories */
+.category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.category img {
+  height: 60px;
+  object-fit: contain;
+  transition: 0.3s;
+}
+
+.category:hover img {
+  transform: scale(1.1);
+}
+
+.category p {
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+/* PRODUCT CARD FIX */
+.product-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 16px;
+  background: #fff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Image Box */
+.product-img-box {
+  height: 160px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-img-box img {
+  max-height: 140px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Text */
+.product-info {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.product-title {
+  font-size: 14px;
+  font-weight: 500;
+  min-height: 40px;
+}
+
+.price {
+  color: green;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Carousel */
+.carousel-inner img {
+  border-radius: 10px;
+}
+
+/* ===== FLIPKART FOOTER ===== */
+.flipkart-footer {
+  background-color: #172337;
+  color: #fff;
+  font-size: 12px;
+}
+
+.flipkart-footer h6 {
+  color: #878787;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.flipkart-footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.flipkart-footer ul li {
+  margin-bottom: 6px;
+}
+
+.flipkart-footer ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.flipkart-footer ul li a:hover {
+  text-decoration: underline;
+}
+
+.flipkart-footer p {
+  color: #fff;
+  line-height: 1.6;
+}
+
+.footer-border {
+  border-left: 1px solid #454d5e;
+  padding-left: 15px;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  border-top: 1px solid #454d5e;
+  padding: 15px 0;
+  margin-top: 20px;
+}
+
+.footer-links span {
+  margin-right: 20px;
+  color: #ffc107;
+  font-weight: 500;
+}
